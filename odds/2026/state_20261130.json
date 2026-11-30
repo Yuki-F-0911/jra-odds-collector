@@ -1,0 +1,168 @@
+{
+ "schedule": [
+  {
+   "yahoo_race_id": "2605050901",
+   "track_id": "東京",
+   "race_number": 1,
+   "post_time": "09:50"
+  },
+  {
+   "yahoo_race_id": "2605050902",
+   "track_id": "東京",
+   "race_number": 2,
+   "post_time": "10:20"
+  },
+  {
+   "yahoo_race_id": "2605050903",
+   "track_id": "東京",
+   "race_number": 3,
+   "post_time": "10:50"
+  },
+  {
+   "yahoo_race_id": "2605050904",
+   "track_id": "東京",
+   "race_number": 4,
+   "post_time": "11:25"
+  },
+  {
+   "yahoo_race_id": "2605050905",
+   "track_id": "東京",
+   "race_number": 5,
+   "post_time": "12:15"
+  },
+  {
+   "yahoo_race_id": "2605050906",
+   "track_id": "東京",
+   "race_number": 6,
+   "post_time": "12:45"
+  },
+  {
+   "yahoo_race_id": "2605050907",
+   "track_id": "東京",
+   "race_number": 7,
+   "post_time": "13:15"
+  },
+  {
+   "yahoo_race_id": "2605050908",
+   "track_id": "東京",
+   "race_number": 8,
+   "post_time": "13:45"
+  },
+  {
+   "yahoo_race_id": "2605050909",
+   "track_id": "東京",
+   "race_number": 9,
+   "post_time": "14:15"
+  },
+  {
+   "yahoo_race_id": "2605050910",
+   "track_id": "東京",
+   "race_number": 10,
+   "post_time": "14:50"
+  },
+  {
+   "yahoo_race_id": "2605050911",
+   "track_id": "東京",
+   "race_number": 11,
+   "post_time": "15:25"
+  },
+  {
+   "yahoo_race_id": "2605050912",
+   "track_id": "東京",
+   "race_number": 12,
+   "post_time": "16:00"
+  }
+ ],
+ "finalized": [
+  "2605050903"
+ ],
+ "last_capture": {
+  "2605050904": "2026-11-30T11:25:01",
+  "2605050903": "2026-11-30T11:20:33",
+  "2605050905": "2026-11-30T11:20:40",
+  "2605050906": "2026-11-30T11:20:46",
+  "2605050907": "2026-11-30T11:20:53",
+  "2605050908": "2026-11-30T11:21:00",
+  "2605050909": "2026-11-30T11:21:06",
+  "2605050910": "2026-11-30T11:21:12",
+  "2605050911": "2026-11-30T11:21:19",
+  "2605050912": "2026-11-30T11:21:26"
+ },
+ "sparse_done": {
+  "2605050904": {
+   "umaren": [
+    "le5",
+    "le2"
+   ],
+   "trio": [
+    "le10",
+    "le4"
+   ]
+  },
+  "2605050903": {},
+  "2605050905": {
+   "umaren": [
+    "le60"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2605050906": {
+   "umaren": [
+    "le90"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2605050907": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2605050908": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2605050909": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2605050910": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2605050911": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2605050912": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  }
+ }
+}
