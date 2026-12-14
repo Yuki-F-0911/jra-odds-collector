@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import csv
 import html
+import json
 import re
 import time
 import urllib.request
@@ -17,6 +18,7 @@ from dataclasses import dataclass
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any
+from urllib.error import HTTPError
 
 TRACK_CODE_MAP = {
     "札幌": "01", "函館": "02", "福島": "03", "新潟": "04", "東京": "05",
@@ -100,23 +102,64 @@ def parse_race_schedule(list_html: str, *, meeting_id: str, track_id: str) -> li
     ]
 
 
-def discover_schedule(race_date: date) -> list[ScheduledRace]:
-    """JRAの開催カレンダーから当日の開催を探し、Yahoo!のレース一覧で発走時刻を得る。
+def jra_has_meetings(race_date: date) -> bool:
+    url = f"https://www.jra.go.jp/keiba/common/calendar/json/{race_date:%Y%m}.json"
+    [month] = json.loads(fetch_html(url))
+    if int(month["month"]) != race_date.month or not month["data"]:
+        raise ValueError(f"JRA monthly calendar is incomplete for {race_date:%Y-%m}")
+    return any(
+        item["race"]
+        for day in month["data"] if int(day["date"]) == race_date.day
+        for item in day["info"]
+    )
 
-    非開催日はカレンダーが404になり、例外を送出する。
-    """
+
+def parse_jra_race_schedule(jra_html: str, *, meeting_id: str, meeting: dict[str, Any]) -> list[ScheduledRace]:
+    track_id = meeting["track_id"]
+    meeting_label = f"{meeting['meeting_no']}回{track_id}{meeting['day_no']}日"
+    tables = re.findall(r"<caption\b[^>]*>(.*?)</caption>(.*?)</table>", jra_html, re.S)
+    table = next((body for caption, body in tables if meeting_label in caption), "")
+    races = []
+    for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>", table, re.S):
+        number = re.search(r'<th scope="row" class="num">(\d+)<span>レース</span>', row)
+        post = re.search(r'<td class="time">(\d+)時(\d+)分</td>', row)
+        if number and post:
+            race_number = int(number[1])
+            post_time = f"{int(post[1]):02d}:{int(post[2]):02d}"
+            races.append(ScheduledRace(f"{meeting_id}{race_number:02d}", track_id, race_number, post_time))
+    return races
+
+
+def discover_schedule(race_date: date) -> list[ScheduledRace]:
+    """JRAの開催日程を確認し、Yahoo!が未掲載ならJRA番組の発走時刻を使う。"""
     calendar_url = (
         f"https://www.jra.go.jp/keiba/calendar{race_date.year}/{race_date.year}/"
         f"{race_date.month}/{race_date.month:02d}{race_date.day:02d}.html"
     )
+    try:
+        jra_html = fetch_html(calendar_url)
+    except HTTPError as error:
+        # 日別ページの 403 / 404 だけでは開催の有無は分からない。
+        if error.code in (403, 404) and not jra_has_meetings(race_date):
+            return []
+        raise
+    meetings = parse_jra_meetings(jra_html)
+    if not meetings:
+        raise ValueError(f"JRA daily calendar has no meeting information for {race_date}")
     races: list[ScheduledRace] = []
-    for meeting in parse_jra_meetings(fetch_html(calendar_url)):
+    for meeting in meetings:
         meeting_id = (
             f"{str(race_date.year)[-2:]}{TRACK_CODE_MAP[meeting['track_id']]}"
             f"{meeting['meeting_no']:02d}{meeting['day_no']:02d}"
         )
         list_html = fetch_with_retry(f"{BASE_URL}/list/{meeting_id}")
-        races.extend(parse_race_schedule(list_html, meeting_id=meeting_id, track_id=meeting["track_id"]))
+        track_id = meeting["track_id"]
+        listed_races = parse_race_schedule(list_html, meeting_id=meeting_id, track_id=track_id)
+        if not listed_races:
+            listed_races = parse_jra_race_schedule(jra_html, meeting_id=meeting_id, meeting=meeting)
+        if not listed_races:
+            raise ValueError(f"Post times unavailable for {race_date} {track_id}")
+        races.extend(listed_races)
     return races
 
 
