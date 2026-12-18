@@ -1,0 +1,549 @@
+{
+ "schedule": [
+  {
+   "yahoo_race_id": "2606050501",
+   "track_id": "中山",
+   "race_number": 1,
+   "post_time": "10:05"
+  },
+  {
+   "yahoo_race_id": "2606050502",
+   "track_id": "中山",
+   "race_number": 2,
+   "post_time": "10:35"
+  },
+  {
+   "yahoo_race_id": "2606050503",
+   "track_id": "中山",
+   "race_number": 3,
+   "post_time": "11:05"
+  },
+  {
+   "yahoo_race_id": "2606050504",
+   "track_id": "中山",
+   "race_number": 4,
+   "post_time": "11:35"
+  },
+  {
+   "yahoo_race_id": "2606050505",
+   "track_id": "中山",
+   "race_number": 5,
+   "post_time": "12:25"
+  },
+  {
+   "yahoo_race_id": "2606050506",
+   "track_id": "中山",
+   "race_number": 6,
+   "post_time": "12:55"
+  },
+  {
+   "yahoo_race_id": "2606050507",
+   "track_id": "中山",
+   "race_number": 7,
+   "post_time": "13:25"
+  },
+  {
+   "yahoo_race_id": "2606050508",
+   "track_id": "中山",
+   "race_number": 8,
+   "post_time": "13:55"
+  },
+  {
+   "yahoo_race_id": "2606050509",
+   "track_id": "中山",
+   "race_number": 9,
+   "post_time": "14:30"
+  },
+  {
+   "yahoo_race_id": "2606050510",
+   "track_id": "中山",
+   "race_number": 10,
+   "post_time": "15:05"
+  },
+  {
+   "yahoo_race_id": "2606050511",
+   "track_id": "中山",
+   "race_number": 11,
+   "post_time": "15:45"
+  },
+  {
+   "yahoo_race_id": "2606050512",
+   "track_id": "中山",
+   "race_number": 12,
+   "post_time": "16:20"
+  },
+  {
+   "yahoo_race_id": "2609050501",
+   "track_id": "阪神",
+   "race_number": 1,
+   "post_time": "09:55"
+  },
+  {
+   "yahoo_race_id": "2609050502",
+   "track_id": "阪神",
+   "race_number": 2,
+   "post_time": "10:25"
+  },
+  {
+   "yahoo_race_id": "2609050503",
+   "track_id": "阪神",
+   "race_number": 3,
+   "post_time": "10:55"
+  },
+  {
+   "yahoo_race_id": "2609050504",
+   "track_id": "阪神",
+   "race_number": 4,
+   "post_time": "11:25"
+  },
+  {
+   "yahoo_race_id": "2609050505",
+   "track_id": "阪神",
+   "race_number": 5,
+   "post_time": "12:15"
+  },
+  {
+   "yahoo_race_id": "2609050506",
+   "track_id": "阪神",
+   "race_number": 6,
+   "post_time": "12:45"
+  },
+  {
+   "yahoo_race_id": "2609050507",
+   "track_id": "阪神",
+   "race_number": 7,
+   "post_time": "13:15"
+  },
+  {
+   "yahoo_race_id": "2609050508",
+   "track_id": "阪神",
+   "race_number": 8,
+   "post_time": "13:45"
+  },
+  {
+   "yahoo_race_id": "2609050509",
+   "track_id": "阪神",
+   "race_number": 9,
+   "post_time": "14:20"
+  },
+  {
+   "yahoo_race_id": "2609050510",
+   "track_id": "阪神",
+   "race_number": 10,
+   "post_time": "14:55"
+  },
+  {
+   "yahoo_race_id": "2609050511",
+   "track_id": "阪神",
+   "race_number": 11,
+   "post_time": "15:30"
+  },
+  {
+   "yahoo_race_id": "2609050512",
+   "track_id": "阪神",
+   "race_number": 12,
+   "post_time": "16:10"
+  },
+  {
+   "yahoo_race_id": "2607040501",
+   "track_id": "中京",
+   "race_number": 1,
+   "post_time": "09:45"
+  },
+  {
+   "yahoo_race_id": "2607040502",
+   "track_id": "中京",
+   "race_number": 2,
+   "post_time": "10:15"
+  },
+  {
+   "yahoo_race_id": "2607040503",
+   "track_id": "中京",
+   "race_number": 3,
+   "post_time": "10:45"
+  },
+  {
+   "yahoo_race_id": "2607040504",
+   "track_id": "中京",
+   "race_number": 4,
+   "post_time": "11:15"
+  },
+  {
+   "yahoo_race_id": "2607040505",
+   "track_id": "中京",
+   "race_number": 5,
+   "post_time": "12:05"
+  },
+  {
+   "yahoo_race_id": "2607040506",
+   "track_id": "中京",
+   "race_number": 6,
+   "post_time": "12:35"
+  },
+  {
+   "yahoo_race_id": "2607040507",
+   "track_id": "中京",
+   "race_number": 7,
+   "post_time": "13:05"
+  },
+  {
+   "yahoo_race_id": "2607040508",
+   "track_id": "中京",
+   "race_number": 8,
+   "post_time": "13:35"
+  },
+  {
+   "yahoo_race_id": "2607040509",
+   "track_id": "中京",
+   "race_number": 9,
+   "post_time": "14:10"
+  },
+  {
+   "yahoo_race_id": "2607040510",
+   "track_id": "中京",
+   "race_number": 10,
+   "post_time": "14:45"
+  },
+  {
+   "yahoo_race_id": "2607040511",
+   "track_id": "中京",
+   "race_number": 11,
+   "post_time": "15:20"
+  },
+  {
+   "yahoo_race_id": "2607040512",
+   "track_id": "中京",
+   "race_number": 12,
+   "post_time": "16:00"
+  }
+ ],
+ "finalized": [],
+ "last_capture": {
+  "2607040501": "2026-12-19T07:15:05",
+  "2609050501": "2026-12-19T07:15:11",
+  "2606050501": "2026-12-19T07:15:16",
+  "2607040502": "2026-12-19T07:15:22",
+  "2609050502": "2026-12-19T07:15:27",
+  "2606050502": "2026-12-19T07:15:32",
+  "2607040503": "2026-12-19T07:15:37",
+  "2609050503": "2026-12-19T07:15:42",
+  "2606050503": "2026-12-19T07:15:48",
+  "2607040504": "2026-12-19T07:15:53",
+  "2609050504": "2026-12-19T07:15:58",
+  "2606050504": "2026-12-19T07:16:03",
+  "2607040505": "2026-12-19T07:16:09",
+  "2609050505": "2026-12-19T07:16:15",
+  "2606050505": "2026-12-19T07:16:21",
+  "2607040506": "2026-12-19T07:16:27",
+  "2609050506": "2026-12-19T07:16:32",
+  "2606050506": "2026-12-19T07:16:38",
+  "2607040507": "2026-12-19T07:16:44",
+  "2609050507": "2026-12-19T07:16:50",
+  "2606050507": "2026-12-19T07:16:56",
+  "2607040508": "2026-12-19T07:17:02",
+  "2609050508": "2026-12-19T07:17:07",
+  "2606050508": "2026-12-19T07:17:13",
+  "2607040509": "2026-12-19T07:17:19",
+  "2609050509": "2026-12-19T07:17:24",
+  "2606050509": "2026-12-19T07:17:30",
+  "2607040510": "2026-12-19T07:17:35",
+  "2609050510": "2026-12-19T07:17:40",
+  "2606050510": "2026-12-19T07:17:46",
+  "2607040511": "2026-12-19T07:17:51",
+  "2609050511": "2026-12-19T07:17:56",
+  "2606050511": "2026-12-19T07:18:01",
+  "2607040512": "2026-12-19T07:18:07",
+  "2609050512": "2026-12-19T07:18:12",
+  "2606050512": "2026-12-19T07:18:18"
+ },
+ "sparse_done": {
+  "2607040501": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050501": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050501": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040502": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050502": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050502": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040503": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050503": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050503": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040504": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050504": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050504": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040505": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050505": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050505": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040506": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050506": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050506": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040507": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050507": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050507": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040508": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050508": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050508": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040509": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050509": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050509": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040510": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050510": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050510": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040511": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050511": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050511": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2607040512": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2609050512": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  },
+  "2606050512": {
+   "umaren": [
+    "early"
+   ],
+   "trio": [
+    "early"
+   ]
+  }
+ }
+}
